@@ -1,0 +1,164 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Артем Абрамов — основатель</title>
+  <meta name="description" content="Артем Абрамов — юрист. Контакты, практики, офис, сайт vinder.pro" />
+  <meta name="color-scheme" content="light dark" />
+  <style>
+    :root{
+      --primary:#24497B;
+      --primary-600:#3B6AA8;
+      --primary-300:#7FB2FF;
+      --bg:linear-gradient(135deg, var(--primary) 0%, var(--primary-600) 55%, var(--primary-300) 100%);
+      --card:#ffffff;
+      --text:#0f172a;
+      --muted:#465870;
+      --ring:rgba(36,73,123,.2);
+      --chip-bg:rgba(255,255,255,.7);
+    }
+    @media (prefers-color-scheme: dark){
+      :root{
+        --card:rgba(15,23,42,.85);
+        --text:#e5e7eb;
+        --muted:#b6c2d1;
+        --chip-bg:rgba(255,255,255,.12);
+      }
+    }
+    *{box-sizing:border-box}
+    html,body{height:100%}
+    body{
+      margin:0; font-family: Inter, ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, "Apple Color Emoji","Segoe UI Emoji";
+      background: var(--bg);
+      color:var(--text);
+      display:grid; place-items:center;
+      padding:24px;
+    }
+    .card{
+      width:min(960px,100%);
+      background:var(--card);
+      backdrop-filter:saturate(1.2) blur(10px);
+      border-radius:24px;
+      box-shadow:0 20px 60px rgba(0,0,0,.25), inset 0 1px 0 rgba(255,255,255,.1);
+      overflow:hidden;
+      border:1px solid rgba(255,255,255,.25);
+    }
+    .hero{
+      position:relative; padding:60px 28px 28px; text-align:center;
+      background:
+        radial-gradient(1200px 400px at 50% -10%, rgba(255,255,255,.35), rgba(255,255,255,0)),
+        linear-gradient(180deg, rgba(255,255,255,.2), rgba(255,255,255,0));
+    }
+    .badge{display:inline-block; padding:6px 12px; border-radius:999px; background:var(--chip-bg); font-size:12px; letter-spacing:.3px; color:var(--muted); border:1px solid rgba(255,255,255,.3)}
+    h1{margin:14px 0 4px; font-size: clamp(28px, 4vw, 44px); letter-spacing:.2px}
+    .pos{margin:0; color:var(--muted); font-size:clamp(14px,2vw,18px)}
+
+    .grid{display:grid; gap:1px; padding:1px; grid-template-columns: 1fr;}
+    @media (min-width: 760px){ .grid{grid-template-columns: 1.2fr .8fr;} }
+
+    .panel{background:rgba(255,255,255,.6); border:1px solid rgba(255,255,255,.45); padding:22px; border-radius:18px}
+    @media (prefers-color-scheme: dark){ .panel{background:rgba(255,255,255,.06); border-color:rgba(255,255,255,.15)} }
+    .panel h2{margin:0 0 12px; font-size:16px; text-transform:uppercase; letter-spacing:.12em; color:var(--muted)}
+
+    .practices{display:flex; flex-wrap:wrap; gap:10px}
+    .chip{padding:10px 14px; border-radius:999px; border:1px dashed rgba(36,73,123,.35); background:var(--chip-bg)}
+
+    .list{display:grid; gap:12px}
+    .item{display:flex; align-items:center; gap:12px; padding:12px 14px; border-radius:14px; background:#fff; border:1px solid rgba(36,73,123,.12)}
+    @media (prefers-color-scheme: dark){ .item{background:rgba(255,255,255,.04); border-color:rgba(255,255,255,.12)} }
+    .icon{width:22px; height:22px; flex:0 0 22px; opacity:.9}
+    .item a{color:inherit; text-decoration:none}
+    .item a:hover{ text-decoration:underline}
+
+    .cta{
+      display:flex; flex-wrap:wrap; gap:12px; justify-content:center; padding:8px 28px 32px
+    }
+    .btn{display:inline-flex; align-items:center; gap:10px; padding:12px 16px; border-radius:14px; font-weight:600; text-decoration:none; background:var(--primary); color:#fff; border:1px solid rgba(255,255,255,.3); box-shadow:0 8px 24px var(--ring)}
+    .btn:active{transform:translateY(1px)}
+    .btn.outline{background:transparent; color:var(--text); border-color:rgba(36,73,123,.35)}
+
+    .site-footer{padding:18px 28px 26px; display:flex; justify-content:center; color:var(--muted); font-size:13px}
+    .bio-block{text-align:center; padding:28px;}
+    .bio-block img{width:160px; height:160px; object-fit:cover; border-radius:50%; border:4px solid var(--primary-300); margin-bottom:16px;}
+    .bio-block p{max-width:600px; margin:0 auto; color:var(--muted); font-size:15px; line-height:1.6}
+  </style>
+</head>
+<body>
+  <main class="card" itemscope itemtype="https://schema.org/Person">
+    <section class="hero">
+      <h1 itemprop="name">Артем Абрамов</h1>
+      <p class="pos" itemprop="jobTitle">Основатель VINDER</p>
+    </section>
+
+    <section class="bio-block">
+      <img src="photo.jpg" alt="Артем Абрамов" itemprop="image" />
+      <p>Артем Абрамов — основатель VINDER, юрист с многолетним опытом в сфере судебных споров. Помогает бизнесу эффективно решать сложные юридические задачи, защищать интересы в судах и предотвращать конфликты на ранних стадиях. Автор методики правовой дипломатии.</p>
+    </section>
+    <section class="grid">
+      <div class="panel">
+        <h2>Практики</h2>
+        <div class="practices" aria-label="Сферы практики">
+          <span class="chip">Правовая дипломатия</span>
+          <span class="chip">Судебные споры</span>
+          <span class="chip">Корпоративное право</span>
+          <span class="chip">Недвижимость</span>
+        </div>
+      </div>
+      <div class="panel">
+        <h2>Контакты</h2>
+        <div class="list">
+          <div class="item">
+            <svg class="icon" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6A19.79 19.79 0 0 1 2.08 4.18 2 2 0 0 1 4.06 2h3a2 2 0 0 1 2 1.72c.12.9.33 1.77.62 2.61a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.47-1.14a2 2 0 0 1 2.11-.45c.84.29 1.71.5 2.61.62A2 2 0 0 1 22 16.92z" stroke="currentColor" stroke-width="1.5"/></svg>
+            <a href="tel:+79655117788" itemprop="telephone">+7 965 511-77-88</a>
+          </div>
+          <div class="item">
+            <svg class="icon" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M21.94 2.34a1.5 1.5 0 0 0-1.58-.24L2.5 9.37a1 1 0 0 0 .06 1.87l5.76 2.2 2.2 5.76a1 1 0 0 0 1.87.06l7.27-17.86a1.5 1.5 0 0 0-.72-1.86ZM10.7 18.3l-1.52-3.98 7.27-7.27-5.75 11.25ZM7.1 12.82 3.52 11.4l15.7-6.01-12.12 7.43Z" fill="currentColor"/></svg>
+            <a href="https://t.me/heart_law" rel="noopener" target="_blank">@heart_law</a>
+          </div>
+          <div class="item">
+            <svg class="icon" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M4 4h16a2 2 0 0 1 2 2v.4l-9.6 5.76a2 2 0 0 1-2.08 0L2 6.4V6a2 2 0 0 1 2-2Zm18 6.09V18a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2v-7.91l7.2 4.32a4 4 0 0 0 4.16 0L22 10.09Z" fill="currentColor"/></svg>
+            <a href="mailto:abramov@vinder.pro" itemprop="email">abramov@vinder.pro</a>
+          </div>
+        </div>
+      </div>
+      <div class="panel">
+        <h2>Сайт</h2>
+        <div class="item">
+          <svg class="icon" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20Zm0 0c3.866 0 7 4.477 7 10s-3.134 10-7 10-7-4.477-7-10 3.134-10 7-10Zm-7 10h14M12 2c2.5 2.7 4 6.2 4 10s-1.5 7.3-4 10c-2.5-2.7-4-6.2-4-10s1.5-7.3 4-10Z" stroke="currentColor" stroke-width="1.2"/></svg>
+          <a href="https://vinder.pro" rel="noopener" target="_blank">vinder.pro</a>
+        </div>
+      </div>
+      <div class="panel">
+        <h2>Офис</h2>
+        <div class="item">
+          <svg class="icon" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M12 2a7 7 0 0 0-7 7c0 5.25 7 13 7 13s7-7.75 7-13a7 7 0 0 0-7-7Zm0 9.5a2.5 2.5 0 1 1 0-5 2.5 2.5 0 0 1 0 5Z" fill="currentColor"/></svg>
+<a href="https://yandex.ru/maps/-/CHhkUX8a" target="_blank" rel="noopener" itemprop="workLocation">
+  Москва, Трубниковский переулок, д. 22, с. 2
+  </div>
+
+      </div>
+    </section>
+
+    <div class="cta">
+      <a class="btn" href="tel:+79655117788">
+        <svg class="icon" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6A19.79 19.79 0 0 1 2.08 4.18 2 2 0 0 1 4.06 2h3a2 2 0 0 1 2 1.72c.12.9.33 1.77.62 2.61a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.47-1.14a2 2 0 0 1 2.11-.45c.84.29 1.71.5 2.61.62A2 2 0 0 1 22 16.92z" stroke="#fff" stroke-width="1.5"/></svg>
+        Позвонить
+      </a>
+      <a class="btn outline" href="https://t.me/abramovvinder" target="_blank" rel="noopener">
+        <svg class="icon" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M21.94 2.34a1.5 1.5 0 0 0-1.58-.24L2.5 9.37a1 1 0 0 0 .06 1.87l5.76 2.2 2.2 5.76a1 1 0 0 0 1.87.06l7.27-17.86a1.5 1.5 0 0 0-.72-1.86Z" fill="currentColor"/></svg>
+        Написать в Telegram
+      </a>
+      <a class="btn outline" href="mailto:abramov@vinder.pro">
+        <svg class="icon" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M4 4h16a2 2 0 0 1 2 2v.4l-9.6 5.76a2 2 0 0 1-2.08 0L2 6.4V6a2 2 0 0 1 2-2Zm18 6.09V18a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2v-7.91l7.2 4.32a4 4 0 0 0 4.16 0L22 10.09Z" fill="currentColor"/></svg>
+        Написать на почту
+      </a>
+    </div>
+
+    <footer class="site-footer">
+      <small>© <span id="y"></span> VINDER • Все права защищены</small>
+    </footer>
+  </main>
+  <script>document.getElementById('y').textContent = new Date().getFullYear()</script>
+</body>
+</html>
